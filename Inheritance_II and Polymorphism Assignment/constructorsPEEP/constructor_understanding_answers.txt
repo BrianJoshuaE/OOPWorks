@@ -1,0 +1,19 @@
+Questions and Answers: Constructor Inheritance
+
+1. Which attributes are initialised by the parent constructor?
+   Answer: The parent constructor initializes the common attributes shared by all objects in the class, such as name and email in the UniversityMember example.
+
+2. Which attributes are initialised by the child constructor?
+   Answer: The child constructor initializes the extra attributes specific to the subclass, such as registration_number and programme in the Student class.
+
+3. Why is super() useful?
+   Answer: super() calls the parent constructor so the inherited attributes are set without rewriting the parent code. It keeps the code clean and avoids duplication.
+
+4. What could go wrong if the child constructor forgot to initialise parent data that the class depends on?
+   Answer: The object may not have the parent attributes it needs, which can cause errors such as AttributeError when methods try to use them. In short, the child object would be incomplete.
+
+5. What is the main idea of using super() in inheritance?
+   Answer: The main idea is to reuse the parent constructor so the child object starts with both the parent data and the child-specific data.
+
+Short revision summary:
+A parent constructor sets the shared information, the child constructor adds the extra data, and super() is used to make sure the parent data is present before the child object is used.
